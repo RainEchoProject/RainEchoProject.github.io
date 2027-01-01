@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>我的博客</title>
+    <link>https://rainechoproject.github.io/</link>
+    <description>记录音乐、文字和生活。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 02 Jan 2027 01:10:20 +0800</lastBuildDate>
+    <item>
+      <title>你好，思忖</title>
+      <link>https://rainechoproject.github.io/posts/hello-sicun/</link>
+      <guid isPermaLink="true">https://rainechoproject.github.io/posts/hello-sicun/</guid>
+      <pubDate>Fri, 01 Jan 2027 20:27:46 +0800</pubDate>
+      <description>欢迎来到你的新博客。</description>
+    </item>
+  </channel>
+</rss>
