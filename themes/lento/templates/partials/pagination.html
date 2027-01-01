@@ -1,0 +1,11 @@
+{{ define "pagination" }}
+  {{ with .Pagination }}
+  {{ if gt .Total 1 }}
+        <nav class="pagination" aria-label="分页">
+          {{ if .PrevURL }}<a rel="prev" href="{{ .PrevURL }}">← 上一页</a>{{ else }}<span class="pagination__disabled">← 上一页</span>{{ end }}
+          <span class="pagination__status">{{ .Current }} / {{ .Total }}</span>
+          {{ if .NextURL }}<a rel="next" href="{{ .NextURL }}">下一页 →</a>{{ else }}<span class="pagination__disabled">下一页 →</span>{{ end }}
+        </nav>
+  {{ end }}
+  {{ end }}
+{{ end }}

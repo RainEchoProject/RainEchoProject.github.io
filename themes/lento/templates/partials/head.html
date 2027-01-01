@@ -1,0 +1,30 @@
+{{ define "head" }}
+  {{- $description := .Site.Description -}}
+  {{- if .Page.Description }}{{ $description = .Page.Description }}{{ end -}}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="generator" content="sicun">
+  <title>{{ if eq .Page.Type "home" }}{{ .Site.Title }}{{ else }}{{ .Page.Title }} · {{ .Site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ $description }}">
+  {{ with .Site.Author }}<meta name="author" content="{{ . }}">
+  {{ end -}}
+  {{ if ne .Page.Type "404" }}<link rel="canonical" href="{{ .Site.URL }}{{ .Page.URL }}">{{ end }}
+  <link rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" href="{{ .Site.URL }}/feed.xml">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <meta property="og:site_name" content="{{ .Site.Title }}">
+  <meta property="og:title" content="{{ .Page.Title }}">
+  <meta property="og:description" content="{{ $description }}">
+  {{ if ne .Page.Type "404" }}<meta property="og:url" content="{{ .Site.URL }}{{ .Page.URL }}">{{ end }}
+  <meta property="og:type" content="{{ if eq .Page.Type "post" }}article{{ else }}website{{ end }}">
+  <script>
+  (function () {
+    try {
+      var saved = localStorage.getItem("sicun-theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.dataset.theme = saved;
+      }
+    } catch (error) {}
+  })();
+  </script>
+  <link rel="stylesheet" href="/assets/style.css">
+{{ end }}

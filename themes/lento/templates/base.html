@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="{{ .Site.Language }}">
+<head>
+{{ template "head" . }}
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="site-shell">
+    {{ template "header" . }}
+    <main id="main" class="site-main">
+{{ template "content" . }}
+    </main>
+    {{ template "footer" . }}
+  </div>
+  <script src="/assets/app.js" defer></script>
+</body>
+</html>

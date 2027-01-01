@@ -1,0 +1,22 @@
+{{ define "content" }}
+      <section class="terms-page">
+        <header class="page-header">
+          <p class="eyebrow">索引</p>
+          <h1 class="page-title">{{ .Page.Title }}</h1>
+        </header>
+        {{ if .Terms }}
+        <ul class="term-list">
+          {{ range .Terms }}
+          <li>
+            <a href="{{ .URL }}">
+              <span>{{ .Name }}</span>
+              <span class="term-list__count">{{ .Count }}</span>
+            </a>
+          </li>
+          {{ end }}
+        </ul>
+        {{ else }}
+        <p class="empty-state">还没有内容。</p>
+        {{ end }}
+      </section>
+{{ end }}

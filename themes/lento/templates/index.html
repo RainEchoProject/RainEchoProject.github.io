@@ -1,0 +1,16 @@
+{{ define "content" }}
+      <section class="home">
+        <header class="home-header">
+          <h1 class="home-title">{{ .Site.Title }}</h1>
+          {{ with .Site.Description }}<p class="home-description">{{ . }}</p>{{ end }}
+        </header>
+        <div class="post-list">
+          {{ range .Posts }}
+            {{ template "post-card" . }}
+          {{ else }}
+          <p class="empty-state">这里还没有文章。</p>
+          {{ end }}
+        </div>
+        {{ template "pagination" . }}
+      </section>
+{{ end }}

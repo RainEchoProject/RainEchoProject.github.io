@@ -1,0 +1,25 @@
+{{ define "content" }}
+      <section class="archive">
+        <header class="page-header">
+          <p class="eyebrow">时间</p>
+          <h1 class="page-title">{{ .Page.Title }}</h1>
+        </header>
+        {{ if .Archives }}
+        {{ range .Archives }}
+        <section class="archive-year" aria-label="{{ .Year }} 年">
+          <h2 class="archive-year__title">{{ .Year }}</h2>
+          <ul class="archive-list">
+            {{ range .Posts }}
+            <li>
+              <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "01-02" }}</time>
+              <a href="{{ .URL }}">{{ .Title }}</a>
+            </li>
+            {{ end }}
+          </ul>
+        </section>
+        {{ end }}
+        {{ else }}
+        <p class="empty-state">还没有文章。</p>
+        {{ end }}
+      </section>
+{{ end }}

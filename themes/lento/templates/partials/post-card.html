@@ -1,0 +1,19 @@
+{{ define "post-card" }}
+        <article class="post-card">
+          <p class="post-card__date">
+            <time datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Format "2006年1月2日" }}</time>
+            {{ if .Draft }}<span class="badge">草稿</span>{{ end }}
+          </p>
+          <div class="post-card__body">
+            <h2 class="post-card__title"><a href="{{ .URL }}">{{ .Title }}</a></h2>
+            {{ with .Summary }}<p class="post-card__summary">{{ . }}</p>{{ end }}
+            {{ if .Tags }}
+            <p class="post-card__tags">
+              {{- range .Tags }}
+              <a class="tag" href="{{ .URL }}">#{{ .Name }}</a>
+              {{- end }}
+            </p>
+            {{ end }}
+          </div>
+        </article>
+{{ end }}

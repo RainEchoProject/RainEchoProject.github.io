@@ -1,0 +1,21 @@
+{{ define "content" }}
+      <section class="listing">
+        <header class="page-header">
+          <p class="eyebrow">{{ if eq .Page.Type "tag" }}标签{{ else }}分类{{ end }}</p>
+          <h1 class="page-title">{{ .Term.Name }}</h1>
+          <p class="page-meta">共 {{ .Term.Count }} 篇文章</p>
+        </header>
+        <div class="post-list">
+          {{ range .Posts }}
+            {{ template "post-card" . }}
+          {{ else }}
+          <p class="empty-state">这里还没有文章。</p>
+          {{ end }}
+        </div>
+        <p class="back-link">
+          <a href="{{ if eq .Page.Type "tag" }}/tags/{{ else }}/categories/{{ end }}">
+            ← 返回{{ if eq .Page.Type "tag" }}标签{{ else }}分类{{ end }}索引
+          </a>
+        </p>
+      </section>
+{{ end }}
