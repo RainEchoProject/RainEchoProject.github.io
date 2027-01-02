@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>TEST</title>
+    <title>我的博客</title>
     <link>https://rainechoproject.github.io/</link>
     <description>记录音乐、文字和生活。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 19:45:09 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 19:52:25 +0800</lastBuildDate>
     <item>
       <title>你好，思忖</title>
       <link>https://rainechoproject.github.io/posts/hello-sicun/</link>
