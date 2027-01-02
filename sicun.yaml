@@ -1,20 +1,23 @@
-title: TEST
-description: 记录音乐、文字和生活。
-author: 你的名字
-url: https://rainechoproject.github.io
-language: zh-CN
-timezone: Asia/Shanghai
-theme: lento
+title: "我的博客"
+description: "记录音乐、文字和生活。"
+author: "你的名字"
+# 发布前改成你的真实站点地址，例如 https://你的用户名.github.io
+url: "https://rainechoproject.github.io"
+language: "zh-CN"
+timezone: "Asia/Shanghai"
+theme: "lento"
 postsPerPage: 10
 menu:
-    - name: 首页
-      path: /
-    - name: 归档
-      path: /archives/
-    - name: 关于
-      path: /about/
+  - name: "首页"
+    path: "/"
+  - name: "归档"
+    path: "/archives/"
+  - name: "关于"
+    path: "/about/"
 params: {}
+
+# 发布到 GitHub Pages 时取消注释并填写；令牌放在 GITHUB_TOKEN 环境变量中
 github:
-    repository: RainEchoProject/RainEchoProject.github.io
-    sourceBranch: main
-    pagesBranch: gh-pages
+  repository: "RainEchoProject/RainEchoProject.github.io"
+  sourceBranch: "main"
+  pagesBranch: "gh-pages"

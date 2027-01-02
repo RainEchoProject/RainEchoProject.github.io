@@ -22,3 +22,8 @@ draft: false
 > 文章使用 Markdown 编写。站点主题位于 `themes/lento/`，可以直接修改。
 
 祝写作顺利。
+
+TEST
+
+
+![kanade.jpeg](/kanade.jpeg)
